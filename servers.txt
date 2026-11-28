@@ -2,3 +2,13 @@ Cloudflare 2MB | https://speed.cloudflare.com/__down?bytes=2000000
 AlexHost Looking Glass | https://lg.alexhost.com/100M.bin
 Leaseweb DE (FRA) | https://speedtest.fra1.de.leaseweb.net/100mb.bin
 OVH FR (SBG) | https://sbg.proof.ovh.net/files/10Mb.dat
+BuyVM LU (Люксембург) | https://speedtest.lu.buyvm.net/100MB.test
+AlexHost MD (Молдова) | https://lg.alexhost.com/100MB.test
+IncogNET NL (Нидерланды) | https://lg-nl.incognet.io/100MB.test
+SwedenDedicated SE (Швеция) | https://swedendedicated.com/100mb.bin
+PrivateLayer CH (Швейцария) | http://chtest.privatelayer.com/100MB_test.bin
+Vultr SE (Стокгольм) | https://sto-se-ping.vultr.com/vultr.com.100MB.bin
+Vultr PL (Варшава) | https://waw-pl-ping.vultr.com/vultr.com.100MB.bin
+Vultr DE (Франкфурт) | https://fra-de-ping.vultr.com/vultr.com.100MB.bin
+OVH FR (Страсбург) | https://sbg.proof.ovh.net/files/10Mb.dat
+OVH FR (Гравлин) | https://gra.proof.ovh.net/files/10Mb.dat
