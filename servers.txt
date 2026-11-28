@@ -1,3 +1,6 @@
 Cloudflare 2MB | https://speed.cloudflare.com/__down?bytes=2000000
 Hetzner DE (FSN) | https://fsn1-speed.hetzner.com/100MB.bin
 Hetzner FI (HEL) | https://hel1-speed.hetzner.com/100MB.bin
+Hetzner DE (NBG) | https://nbg1-speed.hetzner.com/100MB.bin
+Leaseweb DE (FRA) | https://speedtest.fra1.de.leaseweb.net/100mb.bin
+OVH FR (SBG) | https://sbg.proof.ovh.net/files/10Mb.dat
