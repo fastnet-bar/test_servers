@@ -12,3 +12,47 @@ Vultr PL (Варшава) | https://waw-pl-ping.vultr.com/vultr.com.100MB.bin
 Vultr DE (Франкфурт) | https://fra-de-ping.vultr.com/vultr.com.100MB.bin
 OVH FR (Страсбург) | https://sbg.proof.ovh.net/files/10Mb.dat
 OVH FR (Гравлин) | https://gra.proof.ovh.net/files/10Mb.dat
+# === БЕЗЛИМИТНЫЙ ТРАФИК (1 Гбит/с+, США и Европа) ===
+BuyVM US (Лас-Вегас) | https://speedtest.lv.buyvm.net/100MB.test
+BuyVM US (Нью-Йорк) | https://speedtest.ny.buyvm.net/100MB.test
+BuyVM US (Майами) | https://speedtest.mia.buyvm.net/100MB.test
+BuyVM LU (Люксембург) | https://speedtest.lu.buyvm.net/100MB.test
+OVH US (Вирджиния) | https://vin.proof.ovh.us/files/100Mb.dat
+OVH US (Орегон) | https://hil.proof.ovh.us/files/100Mb.dat
+OVH FR (Страсбург) | https://sbg.proof.ovh.net/files/100Mb.dat
+OVH FR (Гравлин) | https://gra.proof.ovh.net/files/100Mb.dat
+AlexHost MD (Молдова) | https://lg.alexhost.com/100MB.test
+
+# === США: БЮДЖЕТНЫЕ И БОЛЬШИЕ ПАКЕТЫ ТРАФИКА ===
+RackNerd US (Лос-Анджелес DC2) | https://lg-lax02.racknerd.com/test_files/100MB.test
+RackNerd US (Лос-Анджелес DC3) | https://lg-lax03.racknerd.com/test_files/100MB.test
+RackNerd US (Сан-Хосе) | https://lg-sj.racknerd.com/test_files/100MB.test
+AlphaVPS US (Нью-Йорк) | https://lgny.alphavps.com/100MB.test
+RamNode US (Нью-Йорк) | http://lg.nyc.ramnode.com/static/100MB.test
+RamNode US (Атланта) | http://lg.atl.ramnode.com/static/100MB.test
+RamNode US (Сиэтл) | http://lg.sea.ramnode.com/static/100MB.test
+RamNode US (Лос-Анджелес) | http://lg.la.ramnode.com/static/100MB.test
+
+# === ЕВРОПА: РАЗНЫЕ СЕТИ И ПРИВАТНЫЕ ХОСТЕРЫ ===
+AlphaVPS BG (София) | https://lgbg.alphavps.com/100MB.test
+AlphaVPS DE (Нюрнберг) | https://lgde.alphavps.com/100MB.test
+AlphaVPS UK (Лондон) | https://lguk.alphavps.com/100MB.test
+Alwyzon AT (Вена) | https://lg.vie.alwyzon.net/100MB.test
+RamNode NL (Нидерланды) | http://lg.nl.ramnode.com/static/100MB.test
+IncogNET NL (Нидерланды) | https://lg-nl.incognet.io/100MB.test
+SwedenDedicated SE (Швеция) | https://swedendedicated.com/100mb.bin
+PrivateLayer CH (Швейцария) | http://chtest.privatelayer.com/100MB_test.bin
+
+# === КРУПНЫЕ ОБЛАКА (США, ЕВРОПА, АЗИЯ — ДЛЯ ПРОВЕРКИ МАРШРУТОВ) ===
+Linode US (Ньюарк) | http://speedtest.newark.linode.com/100MB-newark.bin
+Linode US (Даллас) | http://speedtest.dallas.linode.com/100MB-dallas.bin
+Linode US (Фримонт) | http://speedtest.fremont.linode.com/100MB-fremont.bin
+Linode DE (Франкфурт) | http://speedtest.frankfurt.linode.com/100MB-frankfurt.bin
+Linode UK (Лондон) | http://speedtest.london.linode.com/100MB-london.bin
+Linode SG (Сингапур) | http://speedtest.singapore.linode.com/100MB-singapore.bin
+Linode JP (Токио) | http://speedtest.tokyo2.linode.com/100MB-tokyo2.bin
+Vultr US (Нью-Джерси) | https://nj-us-ping.vultr.com/vultr.com.100MB.bin
+Vultr US (Лос-Анджелес) | https://lax-ca-us-ping.vultr.com/vultr.com.100MB.bin
+Vultr SE (Стокгольм) | https://sto-se-ping.vultr.com/vultr.com.100MB.bin
+Vultr PL (Варшава) | https://waw-pl-ping.vultr.com/vultr.com.100MB.bin
+Vultr DE (Франкфурт) | https://fra-de-ping.vultr.com/vultr.com.100MB.bin
