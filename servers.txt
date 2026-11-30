@@ -1,42 +1,37 @@
-# === ЭТАЛОН И ПОБЕДИТЕЛИ (прошли 4G и Wi-Fi) ===
+# === ЭТАЛОН ===
 Cloudflare 2MB | https://speed.cloudflare.com/__down?bytes=2000000
-AlexHost MD (Молдова) | https://lg.alexhost.com/100M.bin
-SwedenDedicated SE (Швеция) | https://swedendedicated.com/100mb.bin
-AlphaVPS DE (Нюрнберг) | https://lgde.alphavps.com/100MB.test
-AlphaVPS BG (София) | https://lgbg.alphavps.com/100MB.test
-AlphaVPS UK (Лондон) | https://lguk.alphavps.com/100MB.test
-AlphaVPS US (Нью-Йорк) | https://lgny.alphavps.com/100MB.test
-Alwyzon AT (Вена) | https://lg.vie.alwyzon.net/100MB.test
-OVH FR (Страсбург) | https://sbg.proof.ovh.net/files/100Mb.dat
-OVH FR (Гравлин) | https://gra.proof.ovh.net/files/100Mb.dat
 
-# === НОВЫЕ: КРИПТА, ПРИВАТНОСТЬ, ВЫСОКИЙ ТРАФИК / 1-10 Гбит/с ===
-Skhron SE (Стокгольм) | https://lg-se.skhron.com.ua/100M.bin
-Serverius NL (Нидерланды) | https://speedtest1.serverius.net/files/100mb.bin
-HostShield NL (Нидерланды) | http://193.142.59.82/100MB.test
+# === ALEXHOST (все 9 локаций) ===
+AlexHost MD (Молдова) | https://lg.alexhost.com/100M.bin
+AlexHost NL (Амстердам) | https://lg-nl.alexhost.com/100M.bin
+AlexHost SE (Швеция) | https://lg-se.alexhost.com/100M.bin
+AlexHost FR (Франция) | https://lg-fr.alexhost.com/100M.bin
+AlexHost UK (Лондон) | https://lg-uk.alexhost.com/100M.bin
+AlexHost CH (Цюрих) | https://lg-ch.alexhost.com/100M.bin
+AlexHost BG (София) | https://lg-bg.alexhost.com/100M.bin
+AlexHost RO (Бухарест) | https://lg-ro.alexhost.com/100M.bin
+AlexHost US (Лас-Вегас) | https://lg-us.alexhost.com/100M.bin
+
+# === SPEEDYPAGE (все 8 локаций) ===
+SpeedyPage SE (Стокгольм) | https://sto.lg.speedypage.com/100MB.test
 SpeedyPage UK (Лондон) | https://lon.lg.speedypage.com/100MB.test
 SpeedyPage NL (Амстердам) | https://ams.lg.speedypage.com/100MB.test
-SpeedyPage SE (Стокгольм) | https://sto.lg.speedypage.com/100MB.test
 SpeedyPage US (Эшберн) | https://ash.lg.speedypage.com/100MB.test
 SpeedyPage US (Лос-Анджелес) | https://la.lg.speedypage.com/100MB.test
 SpeedyPage SG (Сингапур) | https://sg.lg.speedypage.com/100MB.test
-ShockHosting US (Сиэтл) | https://wa-lg.shockhosting.com/1GB.test
-GreenCloudVPS NL (Амстердам) | http://lgnl.greencloudvps.com/100MB.test
-GreenCloudVPS US (Атланта) | http://lgga.greencloudvps.com/100MB.test
-GreenCloudVPS VN (Хошимин) | http://lg.hcm.greencloudvps.com/100MB.test
-SVR4U MY (Малайзия) | https://speed.svr4u.com/100MB.bin
+SpeedyPage JP (Токио) | https://tyo.lg.speedypage.com/100MB.test
+SpeedyPage AU (Сидней) | https://syd.lg.speedypage.com/100MB.test
 
-# === ЖИВЫЕ НА WI-FI (проверка фильтра ТСПУ у других операторов 4G) ===
-BuyVM LU (Люксембург) | https://speedtest.lu.buyvm.net/100MB.test
-BuyVM US (Нью-Йорк) | https://speedtest.ny.buyvm.net/100MB.test
-BuyVM US (Лас-Вегас) | https://speedtest.lv.buyvm.net/100MB.test
-BuyVM US (Майами) | https://speedtest.mia.buyvm.net/100MB.test
-OVH US (Вирджиния) | https://vin.proof.ovh.us/files/100Mb.dat
-OVH US (Орегон) | https://hil.proof.ovh.us/files/100Mb.dat
-RackNerd US (Лос-Анджелес DC3) | https://lg-lax03.racknerd.com/test_files/100MB.test
-RackNerd US (Сан-Хосе) | https://lg-sj.racknerd.com/test_files/100MB.test
-Vultr SE (Стокгольм) | https://sto-se-ping.vultr.com/vultr.com.100MB.bin
-Vultr PL (Варшава) | https://waw-pl-ping.vultr.com/vultr.com.100MB.bin
-Vultr DE (Франкфурт) | https://fra-de-ping.vultr.com/vultr.com.100MB.bin
-Vultr US (Нью-Джерси) | https://nj-us-ping.vultr.com/vultr.com.100MB.bin
-Vultr US (Лос-Анджелес) | https://lax-ca-us-ping.vultr.com/vultr.com.100MB.bin
+# === ALPHAVPS (все 7 локаций) ===
+AlphaVPS DE (Нюрнберг) | https://lgde.alphavps.com/100MB.test
+AlphaVPS UK (Лондон) | https://lguk.alphavps.com/100MB.test
+AlphaVPS BG (София) | https://lgbg.alphavps.com/100MB.test
+AlphaVPS US (Нью-Йорк) | https://lgny.alphavps.com/100MB.test
+AlphaVPS US (Лос-Анджелес) | https://lgla.alphavps.com/100MB.test
+AlphaVPS US (Даллас) | https://lgdal.alphavps.com/100MB.test
+AlphaVPS US (Сиэтл) | https://lgsea.alphavps.com/100MB.test
+
+# === ОДИНОЧНЫЕ ПОБЕДИТЕЛИ ===
+SwedenDedicated SE (Швеция) | https://swedendedicated.com/100mb.bin
+Alwyzon AT (Вена) | https://lg.vie.alwyzon.net/100MB.test
+Serverius NL (Нидерланды) | https://speedtest1.serverius.net/files/100mb.bin
