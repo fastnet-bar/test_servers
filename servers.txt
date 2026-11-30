@@ -1,37 +1,22 @@
-# === ЭТАЛОН ===
-Cloudflare 2MB | https://speed.cloudflare.com/__down?bytes=2000000
+# === IncogNET ===
+IncogNET NL Naaldwijk (100MB)|https://lg-nl.incognet.io/100MB.test
+IncogNET NL Naaldwijk (LG)|https://ndwk-nl.lg.as210630.net/
+IncogNET FI Finland (100MB)|https://lg-fin.incognet.io/100MB.test
+IncogNET US Liberty Lake WA|https://lblk-us.lg.as210630.net/
+IncogNET US Kansas City MO|https://kcmo-us.lg.as210630.net/
+IncogNET US Allentown PA|https://altw-us.lg.as210630.net/
 
-# === ALEXHOST (все 9 локаций) ===
-AlexHost MD (Молдова) | https://lg.alexhost.com/100M.bin
-AlexHost NL (Амстердам) | https://lg-nl.alexhost.com/100M.bin
-AlexHost SE (Швеция) | https://lg-se.alexhost.com/100M.bin
-AlexHost FR (Франция) | https://lg-fr.alexhost.com/100M.bin
-AlexHost UK (Лондон) | https://lg-uk.alexhost.com/100M.bin
-AlexHost CH (Цюрих) | https://lg-ch.alexhost.com/100M.bin
-AlexHost BG (София) | https://lg-bg.alexhost.com/100M.bin
-AlexHost RO (Бухарест) | https://lg-ro.alexhost.com/100M.bin
-AlexHost US (Лас-Вегас) | https://lg-us.alexhost.com/100M.bin
+# === Servury ===
+Servury NL Amsterdam|https://ams-lg.servury.com/
+Servury CA Montreal|https://mtl-lg.servury.com/
 
-# === SPEEDYPAGE (все 8 локаций) ===
-SpeedyPage SE (Стокгольм) | https://sto.lg.speedypage.com/100MB.test
-SpeedyPage UK (Лондон) | https://lon.lg.speedypage.com/100MB.test
-SpeedyPage NL (Амстердам) | https://ams.lg.speedypage.com/100MB.test
-SpeedyPage US (Эшберн) | https://ash.lg.speedypage.com/100MB.test
-SpeedyPage US (Лос-Анджелес) | https://la.lg.speedypage.com/100MB.test
-SpeedyPage SG (Сингапур) | https://sg.lg.speedypage.com/100MB.test
-SpeedyPage JP (Токио) | https://tyo.lg.speedypage.com/100MB.test
-SpeedyPage AU (Сидней) | https://syd.lg.speedypage.com/100MB.test
+# === Privex ===
+Privex SE Stockholm|https://se1.lg.privex.io/
+Privex NL Amsterdam|https://nl.lg.privex.io/
 
-# === ALPHAVPS (все 7 локаций) ===
-AlphaVPS DE (Нюрнберг) | https://lgde.alphavps.com/100MB.test
-AlphaVPS UK (Лондон) | https://lguk.alphavps.com/100MB.test
-AlphaVPS BG (София) | https://lgbg.alphavps.com/100MB.test
-AlphaVPS US (Нью-Йорк) | https://lgny.alphavps.com/100MB.test
-AlphaVPS US (Лос-Анджелес) | https://lgla.alphavps.com/100MB.test
-AlphaVPS US (Даллас) | https://lgdal.alphavps.com/100MB.test
-AlphaVPS US (Сиэтл) | https://lgsea.alphavps.com/100MB.test
+# === Skhron ===
+Skhron SE Stockholm (100MB)|https://lg-se.skhron.com.ua/100M.bin
+Skhron Network LG|https://skhron.eu/our-network/looking-glass
 
-# === ОДИНОЧНЫЕ ПОБЕДИТЕЛИ ===
-SwedenDedicated SE (Швеция) | https://swedendedicated.com/100mb.bin
-Alwyzon AT (Вена) | https://lg.vie.alwyzon.net/100MB.test
-Serverius NL (Нидерланды) | https://speedtest1.serverius.net/files/100mb.bin
+# === FlokiNET (единый LG на FI/RO/IS/NL) ===
+FlokiNET All Locations|https://lg.flokinet.is/
