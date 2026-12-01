@@ -1,22 +1,54 @@
-# === IncogNET ===
-IncogNET NL Naaldwijk (100MB)|https://lg-nl.incognet.io/100MB.test
-IncogNET NL Naaldwijk (LG)|https://ndwk-nl.lg.as210630.net/
-IncogNET FI Finland (100MB)|https://lg-fin.incognet.io/100MB.test
-IncogNET US Liberty Lake WA|https://lblk-us.lg.as210630.net/
-IncogNET US Kansas City MO|https://kcmo-us.lg.as210630.net/
-IncogNET US Allentown PA|https://altw-us.lg.as210630.net/
+# === Skhron (No-KYC, XMR/LTC — идеально под БД/бэкенд) ===
+Skhron SE Stockholm|https://lg-se.skhron.com.ua/100M.bin
+Skhron PL Warsaw|https://lg.skhron.com.ua/100M.bin
 
-# === Servury ===
-Servury NL Amsterdam|https://ams-lg.servury.com/
-Servury CA Montreal|https://mtl-lg.servury.com/
+# === SwedenDedicated (No-KYC, крипта — БД / релей / нода) ===
+SwedenDedicated SE Stockholm|https://swedendedicated.com/100mb.bin
 
-# === Privex ===
-Privex SE Stockholm|https://se1.lg.privex.io/
-Privex NL Amsterdam|https://nl.lg.privex.io/
+# === IncogNET (No-KYC, XMR/LTC — ноды / релей) ===
+IncogNET NL Naaldwijk|https://lg-nl.incognet.io/100MB.test
 
-# === Skhron ===
-Skhron SE Stockholm (100MB)|https://lg-se.skhron.com.ua/100M.bin
-Skhron Network LG|https://skhron.eu/our-network/looking-glass
+# === SpeedyPage (крипта, порт 10G — ноды / релей) ===
+SpeedyPage SE Stockholm|https://sto.lg.speedypage.com/100MB.test
+SpeedyPage NL Amsterdam|https://ams.lg.speedypage.com/100MB.test
+SpeedyPage UK London|https://lon.lg.speedypage.com/100MB.test
+SpeedyPage US Ashburn|https://ash.lg.speedypage.com/100MB.test
+SpeedyPage SG Singapore|https://sg.lg.speedypage.com/100MB.test
 
-# === FlokiNET (единый LG на FI/RO/IS/NL) ===
-FlokiNET All Locations|https://lg.flokinet.is/
+# === AlphaVPS (крипта, порт 10G — БД / релей / ноды) ===
+AlphaVPS BG Sofia|https://lgbg.alphavps.com/100MB.test
+AlphaVPS DE Nuremberg|https://lgde.alphavps.com/100MB.test
+AlphaVPS UK London|https://lguk.alphavps.com/100MB.test
+AlphaVPS US New York|https://lgny.alphavps.com/100MB.test
+AlphaVPS US Los Angeles|https://lgla.alphavps.com/100MB.test
+AlphaVPS US Seattle|https://lgsea.alphavps.com/100MB.test
+
+# === Alwyzon (крипта, Австрия — БД / релей) ===
+Alwyzon AT Vienna|https://lg.vie.alwyzon.net/100MB.test
+
+# === HostSailor (оффшор, крипта, NL/RO) ===
+HostSailor NL|https://kvm03.tng.hostsailor.com/100MB.test
+
+# === HostSlim / Serverius (крипта, NL) ===
+Serverius NL Meppel|http://speedtest.serverius.net/files/100mb.bin
+
+# === V.PS / xTom (крипта, Европа/Азия — ноды) ===
+VPS NL Amsterdam|https://ams.lg.v.ps/100MB.test
+VPS DE Dusseldorf|https://dus.lg.v.ps/100MB.test
+VPS DE Frankfurt|https://nano-fra.lg.v.ps/100MB.test
+VPS JP Tokyo|https://nrt.lg.v.ps/100MB.test
+
+# === HostEONS (крипта, США — запасные) ===
+HostEONS US Los Angeles|https://lg.la.hosteons.com/100MB.test
+HostEONS US Salt Lake City|https://lg.slc2.hosteons.com/100MB.test
+
+# === GreenCloudVPS (крипта, Азия) ===
+GreenCloudVPS VN Hanoi|http://lgvn.greencloudvps.com/100MB.test
+
+AlexHost|https://lg.alexhost.com/100M.bin
+Servury (строгий No-KYC, XMR/LTC): Амстердам|https://ams-lg.servury.com/100MB.bin
+Servury (строгий No-KYC, XMR/LTC): Монреаль|https://mtl-lg.servury.com/100MB.bin
+ServerAstra (Венгрия, крипта)|https://lg-bud-hun.serverastra.com/100M.bin
+Kuroit (крипта, DDoS-защита): Лондон|https://0cc0c30e17ab28bcba02f006fed35890.ip.looking.house/100.mb
+Kuroit (крипта, DDoS-защита):Западный Мидленд|https://9fe58ae3404836809b163c2e86d8e822.ip.looking.house/100.mb
+Kuroit (крипта, DDoS-защита):Амстердам|https://nl.lg.kuroit.com/
