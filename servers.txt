@@ -1,49 +1,7 @@
-# === THE.Hosting — Казахстан и ближайшие к РФ локации ===
-THE.Hosting Казахстан (Алматы) | https://kz.lg.the.hosting/1000.mb
-THE.Hosting Финляндия (Хельсинки) | https://fi.lg.the.hosting/1000.mb
-THE.Hosting Польша (Варшава) | https://pl.lg.the.hosting/1000.mb
-THE.Hosting Латвия (Рига) | https://lv.lg.the.hosting/1000.mb
-THE.Hosting Литва (Вильнюс) | https://lt.lg.the.hosting/1000.mb
-THE.Hosting Эстония (Таллин) | https://ee.lg.the.hosting/1000.mb
-THE.Hosting Молдова (Кишинёв) | https://md.lg.the.hosting/1000.mb
-THE.Hosting Армения (Ереван) | https://am.lg.the.hosting/1000.mb
-THE.Hosting Турция (Стамбул) | https://tr.lg.the.hosting/1000.mb
-
-# === THE.Hosting — Западная и Центральная Европа ===
-THE.Hosting Нидерланды (Амстердам) | https://nl.lg.the.hosting/1000.mb
-THE.Hosting Германия (Франкфурт) | https://de.lg.the.hosting/1000.mb
-THE.Hosting Великобритания (Лондон) | https://gb.lg.the.hosting/1000.mb
-THE.Hosting Франция (Париж) | https://fr.lg.the.hosting/1000.mb
-THE.Hosting Швеция (Стокгольм) | https://se.lg.the.hosting/1000.mb
-THE.Hosting Дания (Копенгаген) | https://dk.lg.the.hosting/1000.mb
-THE.Hosting Норвегия (Осло) | https://no.lg.the.hosting/1000.mb
-THE.Hosting Швейцария (Женева) | https://ch.lg.the.hosting/1000.mb
-THE.Hosting Австрия (Вена) | https://at.lg.the.hosting/1000.mb
-THE.Hosting Бельгия (Брюссель) | https://be.lg.the.hosting/1000.mb
-THE.Hosting Ирландия (Дублин) | https://ie.lg.the.hosting/1000.mb
-THE.Hosting Испания (Мадрид) | https://es.lg.the.hosting/1000.mb
-THE.Hosting Италия (Милан) | https://it.lg.the.hosting/1000.mb
-THE.Hosting Португалия (Лиссабон) | https://pt.lg.the.hosting/1000.mb
-
-# === THE.Hosting — Восточная и Южная Европа ===
-THE.Hosting Чехия (Прага) | https://cze.lg.the.hosting/1000.mb
-THE.Hosting Словакия (Братислава) | https://sk.lg.the.hosting/1000.mb
-THE.Hosting Венгрия (Будапешт) | https://hu.lg.the.hosting/1000.mb
-THE.Hosting Румыния (Бухарест) | https://ro.lg.the.hosting/1000.mb
-THE.Hosting Болгария (София) | https://bg.lg.the.hosting/1000.mb
-THE.Hosting Сербия (Белград) | https://rs.lg.the.hosting/1000.mb
-THE.Hosting Словения (Любляна) | https://si.lg.the.hosting/1000.mb
-THE.Hosting Албания (Тирана) | https://al.lg.the.hosting/1000.mb
-THE.Hosting Босния (Сараево) | https://ba.lg.the.hosting/1000.mb
-THE.Hosting Греция (Афины) | https://gr.lg.the.hosting/1000.mb
-THE.Hosting Кипр (Никосия) | https://cy.lg.the.hosting/1000.mb
-
-# === THE.Hosting — Америка и Азия ===
-THE.Hosting США | https://usa.lg.the.hosting/1000.mb
-THE.Hosting Канада (Торонто) | https://ca.lg.the.hosting/1000.mb
-THE.Hosting Бразилия (Сан-Паулу) | https://br.lg.the.hosting/1000.mb
-THE.Hosting Гонконг | https://hk.lg.the.hosting/1000.mb
-THE.Hosting Япония (Токио) | https://jp.lg.the.hosting/1000.mb
-THE.Hosting Сингапур | https://sg.lg.the.hosting/1000.mb
-THE.Hosting Малайзия | https://my.lg.the.hosting/1000.mb
-THE.Hosting Австралия (Канберра) | https://au.lg.the.hosting/1000.mb
+armenia | https://ea86b45ad565d8f2aa7ba74af6ed5832.ip.looking.center/100.mb
+hong-kong | https://c6bc404bc23307418a79472b832d207b.ip.looking.center/100.mb
+tel-aviv | https://2c246deffe36158b2cff005f6b64bb4b.ip.looking.center/100.mb
+deli |  https://8b6dd59aefbe2c0859b39d3a0464f22b.ip.looking.center/100.mb
+almaty | https://e822538e3539cc3336e2785abbd913ba.ip.looking.center/100.mb
+helsenki | https://54eec436d5c89502101ad8a73d6a2115.ip.looking.center/100.mb
+paris | https://08e8fbb9352455f1c2ef44c699d6daac.ip.looking.center/100.mb
