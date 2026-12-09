@@ -1,54 +1,49 @@
-# === Skhron (No-KYC, XMR/LTC — идеально под БД/бэкенд) ===
-Skhron SE Stockholm|https://lg-se.skhron.com.ua/100M.bin
-Skhron PL Warsaw|https://lg.skhron.com.ua/100M.bin
+# === THE.Hosting — Казахстан и ближайшие к РФ локации ===
+THE.Hosting Казахстан (Алматы) | https://kz.lg.the.hosting/1000.mb
+THE.Hosting Финляндия (Хельсинки) | https://fi.lg.the.hosting/1000.mb
+THE.Hosting Польша (Варшава) | https://pl.lg.the.hosting/1000.mb
+THE.Hosting Латвия (Рига) | https://lv.lg.the.hosting/1000.mb
+THE.Hosting Литва (Вильнюс) | https://lt.lg.the.hosting/1000.mb
+THE.Hosting Эстония (Таллин) | https://ee.lg.the.hosting/1000.mb
+THE.Hosting Молдова (Кишинёв) | https://md.lg.the.hosting/1000.mb
+THE.Hosting Армения (Ереван) | https://am.lg.the.hosting/1000.mb
+THE.Hosting Турция (Стамбул) | https://tr.lg.the.hosting/1000.mb
 
-# === SwedenDedicated (No-KYC, крипта — БД / релей / нода) ===
-SwedenDedicated SE Stockholm|https://swedendedicated.com/100mb.bin
+# === THE.Hosting — Западная и Центральная Европа ===
+THE.Hosting Нидерланды (Амстердам) | https://nl.lg.the.hosting/1000.mb
+THE.Hosting Германия (Франкфурт) | https://de.lg.the.hosting/1000.mb
+THE.Hosting Великобритания (Лондон) | https://gb.lg.the.hosting/1000.mb
+THE.Hosting Франция (Париж) | https://fr.lg.the.hosting/1000.mb
+THE.Hosting Швеция (Стокгольм) | https://se.lg.the.hosting/1000.mb
+THE.Hosting Дания (Копенгаген) | https://dk.lg.the.hosting/1000.mb
+THE.Hosting Норвегия (Осло) | https://no.lg.the.hosting/1000.mb
+THE.Hosting Швейцария (Женева) | https://ch.lg.the.hosting/1000.mb
+THE.Hosting Австрия (Вена) | https://at.lg.the.hosting/1000.mb
+THE.Hosting Бельгия (Брюссель) | https://be.lg.the.hosting/1000.mb
+THE.Hosting Ирландия (Дублин) | https://ie.lg.the.hosting/1000.mb
+THE.Hosting Испания (Мадрид) | https://es.lg.the.hosting/1000.mb
+THE.Hosting Италия (Милан) | https://it.lg.the.hosting/1000.mb
+THE.Hosting Португалия (Лиссабон) | https://pt.lg.the.hosting/1000.mb
 
-# === IncogNET (No-KYC, XMR/LTC — ноды / релей) ===
-IncogNET NL Naaldwijk|https://lg-nl.incognet.io/100MB.test
+# === THE.Hosting — Восточная и Южная Европа ===
+THE.Hosting Чехия (Прага) | https://cze.lg.the.hosting/1000.mb
+THE.Hosting Словакия (Братислава) | https://sk.lg.the.hosting/1000.mb
+THE.Hosting Венгрия (Будапешт) | https://hu.lg.the.hosting/1000.mb
+THE.Hosting Румыния (Бухарест) | https://ro.lg.the.hosting/1000.mb
+THE.Hosting Болгария (София) | https://bg.lg.the.hosting/1000.mb
+THE.Hosting Сербия (Белград) | https://rs.lg.the.hosting/1000.mb
+THE.Hosting Словения (Любляна) | https://si.lg.the.hosting/1000.mb
+THE.Hosting Албания (Тирана) | https://al.lg.the.hosting/1000.mb
+THE.Hosting Босния (Сараево) | https://ba.lg.the.hosting/1000.mb
+THE.Hosting Греция (Афины) | https://gr.lg.the.hosting/1000.mb
+THE.Hosting Кипр (Никосия) | https://cy.lg.the.hosting/1000.mb
 
-# === SpeedyPage (крипта, порт 10G — ноды / релей) ===
-SpeedyPage SE Stockholm|https://sto.lg.speedypage.com/100MB.test
-SpeedyPage NL Amsterdam|https://ams.lg.speedypage.com/100MB.test
-SpeedyPage UK London|https://lon.lg.speedypage.com/100MB.test
-SpeedyPage US Ashburn|https://ash.lg.speedypage.com/100MB.test
-SpeedyPage SG Singapore|https://sg.lg.speedypage.com/100MB.test
-
-# === AlphaVPS (крипта, порт 10G — БД / релей / ноды) ===
-AlphaVPS BG Sofia|https://lgbg.alphavps.com/100MB.test
-AlphaVPS DE Nuremberg|https://lgde.alphavps.com/100MB.test
-AlphaVPS UK London|https://lguk.alphavps.com/100MB.test
-AlphaVPS US New York|https://lgny.alphavps.com/100MB.test
-AlphaVPS US Los Angeles|https://lgla.alphavps.com/100MB.test
-AlphaVPS US Seattle|https://lgsea.alphavps.com/100MB.test
-
-# === Alwyzon (крипта, Австрия — БД / релей) ===
-Alwyzon AT Vienna|https://lg.vie.alwyzon.net/100MB.test
-
-# === HostSailor (оффшор, крипта, NL/RO) ===
-HostSailor NL|https://kvm03.tng.hostsailor.com/100MB.test
-
-# === HostSlim / Serverius (крипта, NL) ===
-Serverius NL Meppel|http://speedtest.serverius.net/files/100mb.bin
-
-# === V.PS / xTom (крипта, Европа/Азия — ноды) ===
-VPS NL Amsterdam|https://ams.lg.v.ps/100MB.test
-VPS DE Dusseldorf|https://dus.lg.v.ps/100MB.test
-VPS DE Frankfurt|https://nano-fra.lg.v.ps/100MB.test
-VPS JP Tokyo|https://nrt.lg.v.ps/100MB.test
-
-# === HostEONS (крипта, США — запасные) ===
-HostEONS US Los Angeles|https://lg.la.hosteons.com/100MB.test
-HostEONS US Salt Lake City|https://lg.slc2.hosteons.com/100MB.test
-
-# === GreenCloudVPS (крипта, Азия) ===
-GreenCloudVPS VN Hanoi|http://lgvn.greencloudvps.com/100MB.test
-
-AlexHost|https://lg.alexhost.com/100M.bin
-Servury (строгий No-KYC, XMR/LTC): Амстердам|https://ams-lg.servury.com/100MB.bin
-Servury (строгий No-KYC, XMR/LTC): Монреаль|https://mtl-lg.servury.com/100MB.bin
-ServerAstra (Венгрия, крипта)|https://lg-bud-hun.serverastra.com/100M.bin
-Kuroit (крипта, DDoS-защита): Лондон|https://0cc0c30e17ab28bcba02f006fed35890.ip.looking.house/100.mb
-Kuroit (крипта, DDoS-защита):Западный Мидленд|https://9fe58ae3404836809b163c2e86d8e822.ip.looking.house/100.mb
-Kuroit (крипта, DDoS-защита):Амстердам|https://nl.lg.kuroit.com/
+# === THE.Hosting — Америка и Азия ===
+THE.Hosting США | https://usa.lg.the.hosting/1000.mb
+THE.Hosting Канада (Торонто) | https://ca.lg.the.hosting/1000.mb
+THE.Hosting Бразилия (Сан-Паулу) | https://br.lg.the.hosting/1000.mb
+THE.Hosting Гонконг | https://hk.lg.the.hosting/1000.mb
+THE.Hosting Япония (Токио) | https://jp.lg.the.hosting/1000.mb
+THE.Hosting Сингапур | https://sg.lg.the.hosting/1000.mb
+THE.Hosting Малайзия | https://my.lg.the.hosting/1000.mb
+THE.Hosting Австралия (Канберра) | https://au.lg.the.hosting/1000.mb
