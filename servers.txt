@@ -1,7 +1,8 @@
-armenia | https://ea86b45ad565d8f2aa7ba74af6ed5832.ip.looking.center/100.mb
-hong-kong | https://c6bc404bc23307418a79472b832d207b.ip.looking.center/100.mb
-tel-aviv | https://2c246deffe36158b2cff005f6b64bb4b.ip.looking.center/100.mb
-deli |  https://8b6dd59aefbe2c0859b39d3a0464f22b.ip.looking.center/100.mb
-almaty | https://e822538e3539cc3336e2785abbd913ba.ip.looking.center/100.mb
-helsenki | https://54eec436d5c89502101ad8a73d6a2115.ip.looking.center/100.mb
-paris | https://08e8fbb9352455f1c2ef44c699d6daac.ip.looking.center/100.mb
+alwyzon-vie | https://lg.vie.alwyzon.net/100MB.test
+swedendedicated-sto | https://swedendedicated.com/100mb.bin
+alphavps-bg | http://lgbg.alphavps.bg/100MB.test
+alphavps-uk | http://lguk.alphavps.bg/100MB.test
+speedypage-sg | https://sg.lg.speedypage.com/100MB.test
+speedypage-ash | https://ash.lg.speedypage.com/100MB.test
+serverius-nl1 | http://speedtest.serverius.net/files/100mb.bin
+serverius-nl3 | https://speedtest3.serverius.net/100mb.bin
