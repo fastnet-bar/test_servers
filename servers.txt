@@ -20,4 +20,4 @@ speedypage-ashburn | https://ash.lg.speedypage.com/100MB.test
 alphavps-london | http://lguk.alphavps.bg/100MB.test
 
 # SwedenDedicated (высокий трафик, крипта)
-swedendedicated-stockholm | https://swedendedicated.com/100mb.bin
+swedendedicated-stockholm | https://swedendedicated.com/100mb.bin 
