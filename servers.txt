@@ -6,3 +6,39 @@ speedypage-sg | https://sg.lg.speedypage.com/100MB.test
 speedypage-ash | https://ash.lg.speedypage.com/100MB.test
 serverius-nl1 | http://speedtest.serverius.net/files/100mb.bin
 serverius-nl3 | https://speedtest3.serverius.net/100mb.bin
+# BuyVM (безлимит 1-10 Гбит/с, крипта)
+buyvm-luxembourg | https://speedtest.lu.buyvm.net/100MB.test
+buyvm-newyork | https://speedtest.ny.buyvm.net/100MB.test
+buyvm-lasvegas | http://speedtest.lv.buyvm.net/100MB.test
+
+# SpeedyPage (10+ ТБ, крипта, HTTPS)
+speedypage-singapore | https://sg.lg.speedypage.com/100MB.test
+speedypage-ashburn | https://ash.lg.speedypage.com/100MB.test
+
+# HostHatch (10+ ТБ на NVMe/Storage, крипта)
+hosthatch-amsterdam | http://lg.ams.hosthatch.com/100MB.test
+hosthatch-losangeles | http://lg.lax.hosthatch.com/100MB.test
+hosthatch-newyork | http://lg.ny.hosthatch.com/100MB.test
+hosthatch-chicago | http://lg.chi.hosthatch.com/100MB.test
+hosthatch-hongkong | http://lg.hkg.hosthatch.com/100MB.test
+
+# AlphaVPS (10+ ТБ на Storage/старших тарифах, крипта)
+alphavps-sofia | http://lg.alphavps.bg/100MB.test
+alphavps-london | http://lguk.alphavps.bg/100MB.test
+alphavps-losangeles | http://lgla.alphavps.bg/100MB.test
+
+# GreenCloudVPS (10+ ТБ на многих тарифах, крипта)
+greencloud-tokyo | http://lgjp.greencloudvps.com/100MB.test
+greencloud-hongkong | http://lghk.greencloudvps.com/100MB.test
+greencloud-hanoi | http://lgvn.greencloudvps.com/100MB.test
+greencloud-hochiminh | http://lg.hcm.greencloudvps.com/100MB.test
+greencloud-losangeles | http://lgca.greencloudvps.com/100MB.test
+greencloud-atlanta | http://lgga.greencloudvps.com/100MB.test
+
+# RackNerd (10+ ТБ на средних/старших тарифах, крипта)
+racknerd-la-dc01 | http://lg-lax.racknerd.com/100MB.test
+racknerd-la-dc02 | http://lg-lax02.racknerd.com/100MB.test
+racknerd-la-dc05 | http://lg-lax05.racknerd.com/100MB.test
+
+# SwedenDedicated (высокий трафик, крипта)
+swedendedicated-stockholm | https://swedendedicated.com/100mb.bin
